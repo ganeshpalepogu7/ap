@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aura — Experience luxury shopping with our curated premium product catalog. Seamless navigation, fast loading, and minimalist aesthetics." />
+  <title>Aura — Premium Minimalist Catalog</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Global background gradient blobs -->
+  <div class="bg-glow" aria-hidden="true">
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+  </div>
+
+  <!-- App Shell -->
+  <div class="app-container">
+    <!-- Navbar placeholder (rendered by JS) -->
+    <div id="navbar-container"></div>
+
+    <!-- Main Viewport (rendered dynamically by custom client-side router) -->
+    <main id="app-root"></main>
+
+    <!-- Footer placeholder (rendered statically or dynamically) -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__brand">AURA</div>
+        <p class="footer__tagline">Crafting modern design, premium experiences, and sustainable minimalist products.</p>
+        <p class="footer__copyright">&copy; 2026 Aura Inc. All rights reserved. Designed with pure Vanilla JS.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Cart Slide-out Drawer Overlay -->
+  <div id="cart-drawer-overlay" class="drawer-overlay" aria-hidden="true"></div>
+  <div id="cart-drawer-container"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Core App Logic -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
